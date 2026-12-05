@@ -43,19 +43,22 @@ An original, responsive literary blog platform built exclusively with **HTML5**,
 
 ```text
 moonlit-pages/
-├── index.html            # Home page (Hero, Featured story, Explore, Categories, Quotes, Latest)
-├── login.html            # Author sign-in with validation
-├── register.html         # New author account creation with validation
-├── dashboard.html        # Story management console, metrics & table
-├── create-blog.html      # Writing sanctuary with live word count & presets (create & edit)
-├── blog.html             # Full-page reading experience with like counter & share
-├── css/
-│   └── style.css         # Complete CSS3 stylesheet (variables, animations, grid, flexbox)
-├── js/
-│   ├── script.js         # Core Vanilla JS engine (localStorage CRUD, auth, search, toast, sanitizer)
-│   ├── story-service.js  # Story persistence service layer (swap for an API later)
-│   └── write-story.js    # Write & Compose studio (editor, autosave, preview, publish flow)
-└── README.md             # Project documentation
+├── frontend/                 # Everything the browser loads
+│   ├── index.html            # Home page (Hero, Featured story, Explore, Categories, Quotes, Latest)
+│   ├── login.html            # Sign-in with Reader / Author choice
+│   ├── register.html         # Account creation with Reader / Author choice
+│   ├── dashboard.html        # Story management console, metrics & table
+│   ├── create-blog.html      # Writing sanctuary with live word count & presets (create & edit)
+│   ├── blog.html             # Full-page reading experience with like counter & share
+│   ├── css/
+│   │   └── style.css         # Complete CSS3 stylesheet (variables, animations, grid, flexbox)
+│   └── js/
+│       ├── script.js         # Core Vanilla JS engine (localStorage CRUD, auth, search, toast, sanitizer)
+│       ├── story-service.js  # Story persistence service layer (swap for an API later)
+│       └── write-story.js    # Write & Compose studio (editor, autosave, preview, publish flow)
+├── backend/                  # Server-side side of the project
+│   └── serve.py              # Local server that serves the frontend/ folder
+└── README.md                 # Project documentation
 ```
 
 > **Note:** The archive starts completely empty. Blogs appear on the site only after an author registers, signs in, and creates them from the dashboard or writing page — there are no pre-seeded demo stories or demo accounts.
@@ -116,17 +119,17 @@ moonlit-pages/
 Because this project is built with vanilla web technologies, you can run it directly on any normal computer:
 
 ### Option 1: Direct File Opening
-Simply double-click `index.html` or drag it into any modern web browser (Chrome, Edge, Firefox, Safari).
+Simply double-click `frontend/index.html` or drag it into any modern web browser (Chrome, Edge, Firefox, Safari).
 
 ### Option 2: Live Server / Local HTTP Server
 If using VS Code:
-1. Right-click `index.html`.
+1. Right-click `frontend/index.html`.
 2. Click **"Open with Live Server"**.
 
-If using Node.js:
+If using Python:
 ```bash
-npm run dev
-# App will be accessible at http://localhost:3000
+python backend/serve.py
+# App will be accessible at http://127.0.0.1:4173
 ```
 
 ---
