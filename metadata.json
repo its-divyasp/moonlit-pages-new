@@ -1,0 +1,6 @@
+{
+  "name": "Moonlit Pages",
+  "description": "Where every story begins under a quiet moon. An intimate literary space for stories, poetry, thoughts, reflections, and midnight inspiration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

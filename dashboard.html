@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Author Dashboard — Moonlit Pages</title>
+  <meta name="description" content="Manage your stories, drafts, and published works on Moonlit Pages.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-moon-icon">🌙</span>
+        <div>
+          <span class="brand-text">MOONLIT PAGES</span>
+          <span class="brand-subline">Literary Archive</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#explore-stories" class="nav-link">Explore</a></li>
+          <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions">
+        <!-- Filled dynamically by js/script.js -->
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Dashboard Content -->
+  <main class="dashboard-page-wrap" id="dashboard-wrap">
+    <div class="container">
+      
+      <!-- Hero Welcome Banner -->
+      <section class="dashboard-hero">
+        <div class="dashboard-welcome">
+          <div class="section-label">
+            <span>🌙</span>
+            <span>Writer's Sanctuary</span>
+          </div>
+          <h1>Good evening, <span id="dash-user-name">Author</span></h1>
+          <p>What will you write tonight underneath the stars?</p>
+        </div>
+        <div>
+          <a href="create-blog.html" class="btn btn-primary btn-lg">+ Write a New Story</a>
+        </div>
+      </section>
+
+      <!-- Stats Metrics Row -->
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-icon">📖</div>
+          <div>
+            <div class="stat-number" id="dash-stat-total">0</div>
+            <div class="stat-name">Total Chronicles</div>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">✨</div>
+          <div>
+            <div class="stat-number" id="dash-stat-published">0</div>
+            <div class="stat-name">Published Stories</div>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">✒</div>
+          <div>
+            <div class="stat-number" id="dash-stat-drafts">0</div>
+            <div class="stat-name">Secret Drafts</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Management Card & Stories Table -->
+      <section class="dash-management-wrap">
+        <div class="dash-filter-bar">
+          <div class="dash-filter-tabs">
+            <button class="dash-tab active" data-status="All">All Stories</button>
+            <button class="dash-tab" data-status="Published">Published Only</button>
+            <button class="dash-tab" data-status="Draft">Drafts Only</button>
+          </div>
+          <div style="font-size: 0.84rem; color: var(--soft-mauve);">
+            Auto-saved locally in browser storage ✦
+          </div>
+        </div>
+
+        <!-- Table Container (Injected by js/script.js) -->
+        <div id="dash-stories-table-wrap" style="overflow-x: auto;">
+          <!-- Content populated via initDashboardPage() -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Moonlit Pages. Author Sanctuary &amp; Writing Chamber.</p>
+        <div class="footer-stars-ornament">✦ ✦ ✦ 🌙 ✦ ✦ ✦</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/story-service.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

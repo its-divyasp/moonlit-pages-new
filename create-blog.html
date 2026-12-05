@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Write Your Story — Moonlit Pages</title>
+  <meta name="description" content="Pen your thoughts, poetry, or reflections under the quiet moon on Moonlit Pages.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-moon-icon">🌙</span>
+        <div>
+          <span class="brand-text">MOONLIT PAGES</span>
+          <span class="brand-subline">Literary Archive</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#explore-stories" class="nav-link">Explore</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions">
+        <!-- Managed dynamically by js/script.js -->
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Writing Sanctuary Content -->
+  <main class="writing-sanctuary-wrap stars-host">
+    <div class="container">
+      <div class="writing-card">
+
+        <div class="writing-header">
+          <div>
+            <div class="section-label">
+              <span>✒</span>
+              <span>Sanctuary Chamber</span>
+            </div>
+            <h1 id="writing-page-title">Write Your Story</h1>
+            <p id="writing-page-subtitle">Some thoughts deserve a page of their own.</p>
+          </div>
+          <div>
+            <a href="index.html" class="btn btn-outline btn-sm">← Back to Home</a>
+          </div>
+        </div>
+
+        <!-- Shown instead of the form when the visitor is not a signed-in author -->
+        <div class="write-gate" id="writing-gate" hidden></div>
+
+        <form id="moonlit-writing-form" novalidate>
+          <div class="form-group">
+            <label for="story-title" class="form-label">Story Title</label>
+            <input type="text" id="story-title" class="form-input" placeholder="e.g. The Quiet Hours Between Midnight and Dawn">
+            <div class="form-error" id="title-error"></div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="story-category" class="form-label">Literary Category</label>
+              <select id="story-category" class="form-select">
+                <option value="" disabled selected>Select a theme...</option>
+                <option value="Stories">Stories (Fiction &amp; Narrative)</option>
+                <option value="Poetry">Poetry (Verses &amp; Stanzas)</option>
+                <option value="Reflections">Reflections (Quiet Musings)</option>
+                <option value="Books">Books (Marginalia &amp; Reviews)</option>
+                <option value="Dreams">Dreams (Surreal &amp; Ethereal)</option>
+                <option value="Lifestyle">Lifestyle (Rituals &amp; Solitude)</option>
+              </select>
+              <div class="form-error" id="category-error"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="story-author" class="form-label">Author Name</label>
+              <input type="text" id="story-author" class="form-input" placeholder="Your name or pen name">
+              <div class="form-error" id="author-error"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="story-desc" class="form-label">Short Excerpt / Summary</label>
+            <input type="text" id="story-desc" class="form-input" placeholder="A delicate sentence or two to introduce your piece...">
+            <div class="form-error" id="desc-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="story-cover-image" class="form-label">Cover Image URL (or select an atmospheric preset below)</label>
+            <input type="url" id="story-cover-image" class="form-input" placeholder="https://images.unsplash.com/...">
+
+            <div class="cover-presets-row">
+              <span style="font-size: 0.76rem; color: var(--soft-mauve); align-self: center;">Presets:</span>
+              <button type="button" class="preset-chip" data-url="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=900&auto=format&fit=crop">📖 Moonlit Desk</button>
+              <button type="button" class="preset-chip" data-url="https://images.unsplash.com/photo-1532767153582-b1a0e5145009?q=80&w=900&auto=format&fit=crop">🌙 Full Moon Night</button>
+              <button type="button" class="preset-chip" data-url="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=900&auto=format&fit=crop">✒ Vintage Ink &amp; Feather</button>
+              <button type="button" class="preset-chip" data-url="https://images.unsplash.com/photo-1516541196182-6bdb0516ed27?q=80&w=900&auto=format&fit=crop">🕯️ Candlelit Reading</button>
+              <button type="button" class="preset-chip" data-url="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=900&auto=format&fit=crop">🌌 Starry Mountains</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="story-content" class="form-label">Story Body &amp; Manuscript</label>
+            <textarea id="story-content" class="form-textarea story-textarea" placeholder="Pour your thoughts onto the page here... Take your time; the night is young."></textarea>
+
+            <div class="writing-stats-hint">
+              <span id="writing-word-count">0 words • 1 min read</span>
+              <span>Formatting: Paragraphs and line breaks are preserved</span>
+            </div>
+            <div class="form-error" id="content-error"></div>
+          </div>
+
+          <div class="writing-actions-row">
+            <a href="index.html" class="btn btn-ghost">Cancel</a>
+            <button type="button" id="btn-save-draft" class="btn btn-outline">Save as Draft ✒</button>
+            <button type="button" id="btn-publish-story" class="btn btn-primary">Publish to the World ✨</button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Moonlit Pages. Words penned in quiet solitude.</p>
+        <div class="footer-stars-ornament">✦ ✦ ✦ 🌙 ✦ ✦ ✦</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/story-service.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

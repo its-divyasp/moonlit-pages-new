@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moonlit Pages — Where every story begins under a quiet moon</title>
+  <meta name="description" content="An intimate space for stories, thoughts, poetry, reflections, and the little things worth remembering under a quiet moon.">
+  <meta property="og:title" content="Moonlit Pages — Where every story begins under a quiet moon">
+  <meta property="og:description" content="An intimate space for stories, thoughts, poetry, reflections, and the little things worth remembering under a quiet moon.">
+  <meta property="og:type" content="website">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" id="brand-logo">
+        <span class="brand-moon-icon">🌙</span>
+        <div>
+          <span class="brand-text">MOONLIT PAGES</span>
+          <span class="brand-subline">Literary Archive</span>
+        </div>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="#explore-stories" class="nav-link">Explore</a></li>
+          <li><a href="#categories-section" class="nav-link">Categories</a></li>
+          <li><a href="#latest-section" class="nav-link">Latest</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <!-- Dynamic Auth Buttons (Controlled by js/script.js) -->
+      <div class="nav-actions" id="nav-actions">
+        <a href="login.html" class="btn btn-ghost btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-outline btn-sm">Join</a>
+      </div>
+
+      <!-- Hamburger toggle for mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- 1. Atmospheric Hero Section -->
+    <section class="hero-section stars-host" id="hero-section">
+      <div class="hero-moon-glow"></div>
+      
+      <!-- Luminous Moon Orb with gentle float -->
+      <div class="hero-moon-orb">
+        <div class="hero-moon-crater crater-1"></div>
+        <div class="hero-moon-crater crater-2"></div>
+        <div class="hero-moon-crater crater-3"></div>
+      </div>
+
+      <!-- Decorative Celestial Accents -->
+      <span class="butterfly-decor butterfly-1">🦋</span>
+      <span class="butterfly-decor butterfly-2">🦋</span>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span>✨</span>
+          <span>Midnight Literary Sanctuary</span>
+        </div>
+
+        <h1 class="hero-title">
+          MOONLIT PAGES
+          <span class="title-accent">Between Starlight &amp; Stories</span>
+        </h1>
+
+        <p class="hero-tagline">
+          "Where every story begins under a quiet moon."
+        </p>
+
+        <p class="hero-description">
+          An intimate space for stories, thoughts, poetry, reflections, and the little things worth remembering when the world outside has fallen asleep.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#explore-stories" class="btn btn-primary btn-lg">Explore Stories →</a>
+          <a href="create-blog.html" class="btn btn-outline btn-lg">Begin Writing ✒</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Editorial Story (Rendered dynamically) -->
+    <section class="featured-section stars-host">
+      <div class="container">
+        <div class="section-label">
+          <span>🌙</span>
+          <span>Curator's Choice</span>
+        </div>
+        <h2 class="section-title">Featured Story</h2>
+        <div id="featured-story-slot">
+          <!-- Rendered by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Explore Stories Grid with Filters & Search -->
+    <section class="explore-section stars-host" id="explore-stories">
+      <div class="container">
+        <div class="explore-header-row">
+          <div>
+            <div class="section-label">
+              <span>✦</span>
+              <span>The Archive</span>
+            </div>
+            <h2 class="section-title">Explore Stories</h2>
+            <p class="section-subtitle">Filter by theme or search for memories tucked away in the archives.</p>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="filter-search-bar">
+          <div class="category-filter-pills" id="category-pills">
+            <button class="cat-pill active" data-cat="All">All Stories</button>
+            <button class="cat-pill" data-cat="Stories">Stories</button>
+            <button class="cat-pill" data-cat="Poetry">Poetry</button>
+            <button class="cat-pill" data-cat="Reflections">Reflections</button>
+            <button class="cat-pill" data-cat="Books">Books</button>
+            <button class="cat-pill" data-cat="Dreams">Dreams</button>
+            <button class="cat-pill" data-cat="Lifestyle">Lifestyle</button>
+          </div>
+
+          <div class="search-box-wrap">
+            <span class="search-icon-symbol">🔍</span>
+            <input type="text" id="home-search-input" class="search-input" placeholder="Search stories, topics, authors...">
+          </div>
+        </div>
+
+        <!-- Stories Grid -->
+        <div class="stories-grid" id="explore-stories-grid">
+          <!-- Populated by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Literary Categories Grid Section -->
+    <section class="categories-section stars-host" id="categories-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <div class="section-label" style="justify-content: center;">
+            <span>✨</span>
+            <span>Themes &amp; Realms</span>
+          </div>
+          <h2 class="section-title">Browse By Category</h2>
+          <p class="section-subtitle" style="margin: 0.5rem auto 0;">Find the realm that speaks to your heart tonight.</p>
+        </div>
+
+        <div class="categories-grid">
+          <div class="category-tile" data-category="Stories">
+            <span class="category-tile-icon">📖</span>
+            <h3 class="category-tile-name">Stories</h3>
+            <p class="category-tile-desc">Fiction, personal memories, and imagined worlds waiting in the dark.</p>
+          </div>
+
+          <div class="category-tile" data-category="Poetry">
+            <span class="category-tile-icon">✒</span>
+            <h3 class="category-tile-name">Poetry</h3>
+            <p class="category-tile-desc">Words that linger like perfume after midnight rain.</p>
+          </div>
+
+          <div class="category-tile" data-category="Reflections">
+            <span class="category-tile-icon">🌙</span>
+            <h3 class="category-tile-name">Reflections</h3>
+            <p class="category-tile-desc">Honest thoughts gathered from quiet, unhurried moments.</p>
+          </div>
+
+          <div class="category-tile" data-category="Books">
+            <span class="category-tile-icon">📚</span>
+            <h3 class="category-tile-name">Books</h3>
+            <p class="category-tile-desc">Marginalia, cherished passages, and notes from beloved paperbacks.</p>
+          </div>
+
+          <div class="category-tile" data-category="Dreams">
+            <span class="category-tile-icon">✨</span>
+            <h3 class="category-tile-name">Dreams</h3>
+            <p class="category-tile-desc">Ephemeral worlds and surreal visions drifting inside our minds.</p>
+          </div>
+
+          <div class="category-tile" data-category="Lifestyle">
+            <span class="category-tile-icon">🌸</span>
+            <h3 class="category-tile-name">Lifestyle</h3>
+            <p class="category-tile-desc">Candles, tea rituals, and gentle beauty found in everyday days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Atmospheric Midnight Quote Section -->
+    <section class="quote-section stars-host" id="quote-section">
+      <div class="quote-stars-glow"></div>
+      <div class="container quote-container">
+        <span class="quote-ornament">🕯️ ✨ 🌙</span>
+        <blockquote class="quote-text">
+          "Some stories are written in ink. Others are written in the quiet spaces between stars."
+        </blockquote>
+        <div class="quote-author">— Moonlit Pages Journal</div>
+      </div>
+    </section>
+
+    <!-- 6. Latest Stories Section -->
+    <section class="latest-section stars-host" id="latest-section">
+      <div class="container">
+        <div class="section-label">
+          <span>🕯️</span>
+          <span>Recent Pages</span>
+        </div>
+        <h2 class="section-title">Latest Whispers</h2>
+        <p class="section-subtitle">Chronological entries penned across quiet evenings.</p>
+
+        <div class="latest-list" id="latest-stories-list">
+          <!-- Populated by js/script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-moon-icon">🌙</span>
+            <span class="brand-text">MOONLIT PAGES</span>
+          </a>
+          <p>
+            Where every story begins under a quiet moon. An intimate haven for essays, poems, reflections, and dreams.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-link" title="Twitter / X" aria-label="Twitter">✦</a>
+            <a href="#" class="footer-social-link" title="Instagram" aria-label="Instagram">🌸</a>
+            <a href="#" class="footer-social-link" title="Pinterest" aria-label="Pinterest">✒</a>
+            <a href="#" class="footer-social-link" title="Substack" aria-label="Substack">🌙</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Exploration</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#explore-stories">Archive Stories</a></li>
+            <li><a href="#categories-section">Literary Themes</a></li>
+            <li><a href="#latest-section">Latest Entries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sanctuary</h4>
+          <ul class="footer-links">
+            <li><a href="login.html">Author Login</a></li>
+            <li><a href="register.html">Join Sanctuary</a></li>
+            <li><a href="dashboard.html">My Dashboard</a></li>
+            <li><a href="create-blog.html">Write a Story</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Colophon</h4>
+          <ul class="footer-links">
+            <li><span style="color: var(--soft-mauve);">Crafted in pure HTML5, CSS3 &amp; JS</span></li>
+            <li><span style="color: var(--soft-mauve);">Browser-local persistence</span></li>
+            <li><span style="color: var(--muted-gold);">Midnight Edition 2026</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Moonlit Pages. All stories and dreams softly reserved.</p>
+        <div class="footer-stars-ornament">✦ ✦ ✦ 🌙 ✦ ✦ ✦</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

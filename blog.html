@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Story — Moonlit Pages</title>
+  <meta name="description" content="Read full literary story under the quiet moon on Moonlit Pages.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-moon-icon">🌙</span>
+        <div>
+          <span class="brand-text">MOONLIT PAGES</span>
+          <span class="brand-subline">Literary Archive</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#explore-stories" class="nav-link">Explore</a></li>
+          <li><a href="index.html#categories-section" class="nav-link">Categories</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions">
+        <!-- Filled dynamically by js/script.js -->
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Article Reading Sanctuary Content -->
+  <main class="reader-page-wrap stars-host">
+    <div class="container" id="reader-container">
+      <!-- Injected dynamically by initBlogReadingPage() in js/script.js -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Moonlit Pages. All stories and dreams softly reserved.</p>
+        <div class="footer-stars-ornament">✦ ✦ ✦ 🌙 ✦ ✦ ✦</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/story-service.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
