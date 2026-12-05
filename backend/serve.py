@@ -10,8 +10,8 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 FRONTEND_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "frontend")
-HOST = "127.0.0.1"
-PORT = 4173
+HOST = "0.0.0.1"
+PORT = int(os.environ.get("PORT", 4173))
 
 
 class NoCacheHandler(SimpleHTTPRequestHandler):
