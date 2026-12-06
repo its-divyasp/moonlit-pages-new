@@ -1,0 +1,6 @@
+# Moonlit Pages is a static HTML/CSS/vanilla JS site that lives in frontend/.
+# It needs no bundling, so publish that folder directly instead of running Vite
+# (whose config points at entry files that don't exist at the repo root).
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "frontend"
